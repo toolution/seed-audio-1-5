@@ -16,6 +16,7 @@ The Python and Node.js examples use fal's queue API. The cURL example uses ByteP
 ## Raw Markdown and code
 
 - [README.md](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/README.md)
+- [简体中文 README](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/README.zh-CN.md)
 - [Demos Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/demos.md)
 - [API Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/api.md)
 - [Prompt recipes in Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/use-cases.md)

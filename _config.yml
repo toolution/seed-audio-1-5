@@ -15,6 +15,7 @@ defaults:
       path: README.zh-CN.md
     values:
       lang: zh-CN
+      description: 查阅豆包 Seed Audio 1.5 试听样例、提示词与 API 代码，了解视频配声、翻译配音和音频拆轨。
   - scope:
       path: docs/demos.md
     values:
