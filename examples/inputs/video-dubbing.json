@@ -1,0 +1,5 @@
+{
+  "video_url": "https://example.com/your-authorized-video.mp4",
+  "prompt": "Match the performance to the reference video. [0.0s:4.0s] A warm narrator says only: 'Open the side pocket before you pack.' Bring up the zipper sound when it moves on screen. Keep music out of the dialogue.",
+  "output_format": "wav"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "dola-seed-audio-1-5-261128",
+  "content": [
+    {
+      "type": "text",
+      "text": "A warm English narrator says only: 'The view is just ahead.' Speak naturally and clearly. No background music."
+    }
+  ],
+  "output_format": "wav",
+  "audio_config": { "sample_rate": 44100 }
+}

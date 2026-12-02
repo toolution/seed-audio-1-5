@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toolution.github.io/seed-audio-1-5/sitemap.xml

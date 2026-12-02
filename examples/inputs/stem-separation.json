@@ -1,0 +1,5 @@
+{
+  "audio_url": "https://example.com/your-authorized-mix.wav",
+  "prompt": "Extract separate tracks for speech, background music, and environmental sounds. Give each track a descriptive name.",
+  "output_format": "wav"
+}

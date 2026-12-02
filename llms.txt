@@ -1,0 +1,29 @@
+# Seed Audio 1.5 API Guide, Demos & Use Cases
+
+> Independent bilingual guide to ByteDance Seed Audio 1.5. It helps creators choose between text-to-audio, video-guided sound, video translation, and stem separation, with sample outputs, API code, and developer workflows.
+
+The Python and Node.js examples use fal's queue API. The cURL example uses BytePlus ModelArk's synchronous API. Request fields and access vary by provider. Example input URLs for user media must be replaced before submission.
+
+## Guides
+
+- [English guide](https://toolution.github.io/seed-audio-1-5/): Capabilities, workflow selection, and where to try the model.
+- [简体中文指南](https://toolution.github.io/seed-audio-1-5/README.zh-CN.html): 使用方法、试听、场景与接入索引。
+- [Demos](https://toolution.github.io/seed-audio-1-5/docs/demos.html): Audio and video examples from ByteDance Seed and fal, with listening criteria.
+- [API quickstart](https://toolution.github.io/seed-audio-1-5/docs/api.html): Endpoint and result fields, setup, code, and queue recovery.
+- [Use cases and prompts](https://toolution.github.io/seed-audio-1-5/docs/use-cases.html): Product video sound, audio drama, multilingual tutorials, and stem separation.
+- [Developer projects](https://toolution.github.io/seed-audio-1-5/docs/projects.html): ComfyUI, DaVinci Resolve, MCP, prompt linting, and API recipes.
+
+## Raw Markdown and code
+
+- [README.md](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/README.md)
+- [Demos Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/demos.md)
+- [API Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/api.md)
+- [Prompt recipes in Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/use-cases.md)
+- [Developer projects Markdown](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/docs/projects.md)
+- [Python example](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/examples/python/run.py)
+- [Node.js example](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/examples/node/run.mjs)
+- [ModelArk request JSON](https://raw.githubusercontent.com/toolution/seed-audio-1-5/main/examples/modelark-text-to-audio.json)
+
+## Primary source
+
+- [ByteDance Seed release announcement](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production): Official capabilities, samples, and limitations, published November 30, 2026.

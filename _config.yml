@@ -1,0 +1,37 @@
+title: Seed Audio 1.5 API Guide, Demos & Use Cases
+description: Listen to Seed Audio 1.5 demos and learn how to generate audio, dub and translate videos, and split stems with Python, Node.js, or cURL.
+url: https://toolution.github.io
+baseurl: /seed-audio-1-5
+theme: jekyll-theme-primer
+lang: en
+plugins:
+  - jekyll-relative-links
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: README.zh-CN.md
+    values:
+      lang: zh-CN
+  - scope:
+      path: docs/demos.md
+    values:
+      description: Hear ByteDance and fal Seed Audio 1.5 samples for video sound, multilingual dubbing, stem separation, and audio drama.
+  - scope:
+      path: docs/api.md
+    values:
+      description: Use the Seed Audio 1.5 API with fal Python and Node.js or BytePlus ModelArk cURL, with sample requests and queue recovery.
+  - scope:
+      path: docs/use-cases.md
+    values:
+      description: Copy Seed Audio 1.5 prompts for product video sound, dialogue, video translation, and audio stem separation.
+  - scope:
+      path: docs/projects.md
+    values:
+      description: Explore Seed Audio 1.5 workflows for DaVinci Resolve, ComfyUI, MCP agents, and prompt validation.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - examples/node/node_modules

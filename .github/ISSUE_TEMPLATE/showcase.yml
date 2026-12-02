@@ -1,0 +1,21 @@
+name: Submit a Seed Audio 1.5 project
+description: Share a public demo, integration, or reproducible workflow.
+title: "[Showcase] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Project or workflow URL
+    validations:
+      required: true
+  - type: input
+    id: demo
+    attributes:
+      label: Public audio or video demo URL
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Scenario and reproduction steps
+      description: Include the provider, model version, input type, and output. Use public sample material.
+    validations:
+      required: true
