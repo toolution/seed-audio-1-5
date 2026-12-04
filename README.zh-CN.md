@@ -2,7 +2,7 @@
 
 [English](README.md) · [效果试听](docs/demos.md) · [API 快速开始](docs/api.md) · [场景与提示词](docs/use-cases.md) · [开发者实践](docs/projects.md)
 
-Seed Audio 1.5 是字节跳动 Seed 团队发布的音频创作模型。可以根据文字、参考音频或视频生成对白、环境声与音效，也可以给视频做跨语种翻配，或从混音里拆出可编辑的音轨。这里是独立的使用指南。 [模型发布页](https://seed.bytedance.com/seedaudio1_5)
+Seed Audio 1.5 是字节跳动 Seed 团队发布的音频创作模型。可以根据文字、参考音频或视频生成对白、环境声与音效，也可以给视频做跨语种翻配，或从混音里拆出可编辑的音轨。这里是独立的使用指南。 [Seed Audio Wiki](https://seedaudio.wiki/)（英文） · [模型发布页](https://seed.bytedance.com/seedaudio1_5)
 
 | 你想做什么 | 从哪里开始 | 试听时重点检查 |
 | --- | --- | --- |

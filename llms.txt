@@ -6,7 +6,7 @@ The Python and Node.js examples use fal's queue API. The cURL example uses ByteP
 
 ## Guides
 
-- [English guide](https://toolution.github.io/seed-audio-1-5/): Capabilities, workflow selection, and where to try the model.
+- [Seed Audio Wiki](https://seedaudio.wiki/): Models, API facts, best practices, and prompt examples.
 - [简体中文指南](https://toolution.github.io/seed-audio-1-5/README.zh-CN.html): 使用方法、试听、场景与接入索引。
 - [Demos](https://toolution.github.io/seed-audio-1-5/docs/demos.html): Audio and video examples from ByteDance Seed and fal, with listening criteria.
 - [API quickstart](https://toolution.github.io/seed-audio-1-5/docs/api.html): Endpoint and result fields, setup, code, and queue recovery.

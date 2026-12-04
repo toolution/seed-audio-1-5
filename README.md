@@ -26,7 +26,7 @@ For existing footage, use **video-to-audio** when you already know what should b
 
 ## Repository and agent index
 
-[GitHub source and examples](https://github.com/toolution/seed-audio-1-5) · [Agent index](llms.txt) · [Documentation site](https://toolution.github.io/seed-audio-1-5/)
+[GitHub source and examples](https://github.com/toolution/seed-audio-1-5) · [Agent index](llms.txt) · [Seed Audio Wiki](https://seedaudio.wiki/)
 
 ## Contribute a workflow
 
